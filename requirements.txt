@@ -1,0 +1,7 @@
+google-genai
+transformers
+python-dotenv
+openai
+langchain
+langchain-openai
+
